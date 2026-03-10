@@ -1,6 +1,6 @@
-# 📱 scan_APP – AI Shape Detection
+# 📱 scan_app – AI Shape Detection
 
-**scan_APP** is a mobile application built with **Flutter** that can **recognize geometric shapes using the phone camera** thanks to an **on-device artificial intelligence model** (TensorFlow Lite).
+**scan_app** is a mobile application built with **Flutter** that can **recognize geometric shapes using the phone camera** thanks to an **on-device artificial intelligence model** (TensorFlow Lite).
 
 This project is a **prototype of embedded computer vision (on-device AI)**.
 
