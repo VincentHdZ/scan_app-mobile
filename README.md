@@ -1,39 +1,40 @@
-# 📱 scan_app – AI Shape Detection
+# 📱 scan_APP – AI Shape Detection
 
-**scan_APP** est une application mobile développée avec **Flutter** permettant de **reconnaître des formes géométriques via la caméra du téléphone** grâce à un **modèle d’intelligence artificielle exécuté directement sur l’appareil** (TensorFlow Lite).
+**scan_APP** is a mobile application built with **Flutter** that can **recognize geometric shapes using the phone camera** thanks to an **on-device artificial intelligence model** (TensorFlow Lite).
 
-Ce projet est un **prototype de vision par ordinateur embarquée (on-device AI)**.
-
----
-
-# 🎯 Objectif
-
-Démontrer qu'il est possible de :
-
-* capturer une image via la **caméra du téléphone**
-* analyser l'image avec un **modèle IA embarqué**
-* identifier un objet **sans serveur ni connexion internet**
+This project is a **prototype of embedded computer vision (on-device AI)**.
 
 ---
 
-# 🧠 Formes reconnues
+# 🎯 Objective
 
-Le modèle peut identifier les formes suivantes :
+Demonstrate that it is possible to:
+
+* capture an image using the **phone camera**
+* analyze the image with an **embedded AI model**
+* identify an object **without any server or internet connection**
+
+---
+
+# 🧠 Recognized Shapes
+
+The model can identify the following shapes:
 
 * Circle
 * Square
 * Triangle
 * Cross
 
-Après la prise de photo, l'application affiche la **forme détectée et son score de confiance**.
+After taking a photo, the application displays the **detected shape and its confidence score**.
 
 ---
 
 # 📊 Dataset
 
-Le modèle a été entraîné avec un **dataset simple d’images de formes géométriques**.
+The model was trained using a **simple dataset of geometric shape images**.
 
-Chaque classe contient des images représentant une forme :
+Each class contains images representing a shape:
+
 
 ```
 circle/
@@ -42,64 +43,67 @@ triangle/
 cross/
 ```
 
-Pour améliorer la précision du modèle, il serait nécessaire d’utiliser :
 
-* un **dataset plus large**
-* des **variations d’angles**
-* des **conditions de lumière différentes**
-* des **images prises avec un téléphone**
+To improve the model accuracy, it would be necessary to use:
+
+* a **larger dataset**
+* **different angles**
+* **various lighting conditions**
+* **images captured with a mobile phone**
 
 ---
 
-# 🤖 Training du modèle
+# 🤖 Model Training
 
-Le modèle est entraîné avec :
+The model is trained with:
 
 * **Python**
 * **TensorFlow / Keras**
 
-Pipeline d'entraînement :
+Training pipeline:
+
 
 ```
 Dataset images
-     ↓
-Training TensorFlow
-     ↓
-Export modèle
-     ↓
-Conversion TensorFlow Lite
-     ↓
+    ↓
+TensorFlow training
+    ↓
+Model export
+    ↓
+TensorFlow Lite conversion
+    ↓
 shape_classifier.tflite
 ```
 
-Le modèle est ensuite intégré dans l'application Flutter via **TensorFlow Lite**.
+The model is then integrated into the Flutter application using **TensorFlow Lite**.
 
 ---
 
-# ⚙️ Stack technique
+# ⚙️ Tech Stack
 
 ### Mobile
 
 * **Flutter**
 * **Dart**
 
-Plugins utilisés :
+Plugins used:
 
 * `camera`
 * `tflite_flutter`
 * `image`
 
-### Intelligence artificielle
+### Artificial Intelligence
 
 * **Python**
 * **TensorFlow / Keras**
 * **TensorFlow Lite**
 
-Le modèle est exporté en **`.tflite`** afin d'être exécuté directement sur le téléphone.
+The model is exported as a **`.tflite`** file to run directly on the device.
 
 ---
 
-# 🏗 Fonctionnement
+# 🏗 How It Works
+
 
 ```
 Caméra
@@ -120,37 +124,36 @@ Résultat affiché
 
 # ⚠️ Limitations
 
-Ce projet est un **prototype** et présente certaines limitations :
+This project is a **prototype** and has some limitations:
 
-* dataset limité
-* reconnaissance optimisée pour des formes simples
-* peu de variations dans les images d'entraînement
-* pas de détection en temps réel (photo uniquement)
+* limited dataset
+* recognition optimized for simple shapes
+* limited variation in training images
+* no real-time detection (photo capture only)
 
 ---
 
 # 🚀 Installation
 
-Cloner le projet :
+Clone the project:
 
 ```bash
 git clone <repo>
 cd scan_APP
-```
 
-Installer les dépendances :
+Install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-Ajouter le modèle dans :
+Add the model to:
 
 ```
 assets/shape_classifier.tflite
 ```
 
-Puis lancer l'application :
+Then run the application:
 
 ```bash
 flutter run
@@ -158,12 +161,12 @@ flutter run
 
 ---
 
-# 🔬 Objectif du prototype
+# 🔬 Prototype Goal
 
-Ce projet sert de **preuve de faisabilité** pour intégrer de la **vision par ordinateur directement dans une application mobile**.
+This project serves as a proof of concept for integrating computer vision directly into a mobile application.
 
-Cette approche peut être étendue à des cas d’usage plus avancés comme :
+This approach can be extended to more advanced use cases such as:
 
-* reconnaissance d’éléments sur un **plan architectural**
-* scan d’objets techniques
-* identification d’éléments dans un environnement réel
+* recognizing elements on an **architectural plan**
+* scanning technical objects
+* identifying elements in a **real-world environment**
