@@ -4,7 +4,6 @@
 
 This project is a **prototype of embedded computer vision (on-device AI)**.
 
----
 
 # 🎯 Objective
 
@@ -14,7 +13,6 @@ Demonstrate that it is possible to:
 * analyze the image with an **embedded AI model**
 * identify an object **without any server or internet connection**
 
----
 
 # 🧠 Recognized Shapes
 
@@ -27,7 +25,6 @@ The model can identify the following shapes:
 
 After taking a photo, the application displays the **detected shape and its confidence score**.
 
----
 
 # 📊 Dataset
 
@@ -51,7 +48,6 @@ To improve the model accuracy, it would be necessary to use:
 * **various lighting conditions**
 * **images captured with a mobile phone**
 
----
 
 # 🤖 Model Training
 
@@ -77,7 +73,6 @@ shape_classifier.tflite
 
 The model is then integrated into the Flutter application using **TensorFlow Lite**.
 
----
 
 # ⚙️ Tech Stack
 
@@ -100,7 +95,6 @@ Plugins used:
 
 The model is exported as a **`.tflite`** file to run directly on the device.
 
----
 
 # 🏗 How It Works
 
@@ -120,8 +114,6 @@ Classification
 Résultat affiché
 ```
 
----
-
 # ⚠️ Limitations
 
 This project is a **prototype** and has some limitations:
@@ -131,7 +123,6 @@ This project is a **prototype** and has some limitations:
 * limited variation in training images
 * no real-time detection (photo capture only)
 
----
 
 # 🚀 Installation
 
@@ -159,7 +150,6 @@ Then run the application:
 flutter run
 ```
 
----
 
 # 🔬 Prototype Goal
 
